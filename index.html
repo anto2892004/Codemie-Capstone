@@ -25,9 +25,19 @@
       <p role="alert" class="message" hidden id="quantity-error"></p>
     </div>
 
+    <div class="field">
+      <label for="discount-input">Discount (%)</label>
+      <input type="text" inputmode="decimal" autocomplete="off" id="discount-input" aria-describedby="discount-error">
+      <p role="alert" class="message" hidden id="discount-error"></p>
+    </div>
+
     <button type="button" id="calculate-button">Calculate Total</button>
 
-    <p role="status" class="total" hidden id="total-output"></p>
+    <div role="status" class="results" hidden id="results">
+      <p class="result-line"><span class="result-label">Subtotal: </span><span id="subtotal-output"></span></p>
+      <p class="result-line"><span class="result-label">Discount amount: </span><span id="discount-output"></span></p>
+      <p class="result-line result-final"><span class="result-label">Final total: </span><span id="final-output"></span></p>
+    </div>
   </main>
 </body>
 </html>
