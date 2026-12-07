@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculate Total Bill</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <main class="page">
+    <h1>Calculate Total Bill</h1>
+
+    <div class="field">
+      <label for="price-input">Item price</label>
+      <input type="text" inputmode="decimal" autocomplete="off" id="price-input" aria-describedby="price-error">
+      <p role="alert" class="message" hidden id="price-error"></p>
+    </div>
+
+    <div class="field">
+      <label for="quantity-input">Item quantity</label>
+      <input type="text" inputmode="numeric" autocomplete="off" id="quantity-input" aria-describedby="quantity-error">
+      <p role="alert" class="message" hidden id="quantity-error"></p>
+    </div>
+
+    <button type="button" id="calculate-button">Calculate Total</button>
+
+    <p role="status" class="total" hidden id="total-output"></p>
+  </main>
+</body>
+</html>
